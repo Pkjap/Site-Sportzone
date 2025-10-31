@@ -83,13 +83,14 @@ h6{
     color: #2563EB;
 }
 
-table{
-    width: 70%;
+section table{
+    width: 80%;
     font-weight: 100;
-    margin-left: 300px;
-    border-radius: 100%;
+    margin: 20px auto;
     background-color: #fff;
     border-collapse: collapse;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
    
 }
 
@@ -99,18 +100,29 @@ caption{
     font-size: 1.6rem;
     padding-bottom: 30px;
     padding-top: 200px;
+   
     
 }
 
 thead{
     background: linear-gradient(90deg, #2563EB 0%, #16A34A 100%); 
-    border-collapse: collapse;
+    height: 50px;
+}
+thead th:first-child{
+    border-radius: 10px 0px 0px 0px;
+    border: none;
+}
+
+thead th:last-child{
+    border-radius: 0px 10px 0px 0px;
+    border: none;
 }
 
 th{
    border-collapse: collapse;
    color: #fff;
 }
+
 tbody{
     padding: 50px 50px;
     
